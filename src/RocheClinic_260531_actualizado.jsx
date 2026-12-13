@@ -385,7 +385,7 @@ export default function RocheClinic() {
       {!isMobile && (
         <div style={{ background: BLUE, padding: "10px 2.5rem" }}>
           <div style={{ maxWidth: 1280, margin: "0 auto", display: "flex", justifyContent: "center", gap: "3rem", flexWrap: "wrap" }}>
-            {[["📞", "647 528 201 / 960 914 274"], ["✉️", "clinicaroche@gmail.com"], ["📷", "@rocheclinic"]].map(([icon, text]) => (
+            {[["📞", "647 528 201 / 960 914 274"], ["✉️", "info@rocheclinic.es"], ["📷", "@rocheclinic"]].map(([icon, text]) => (
               <span key={text} style={{ ...lat, fontSize: 11, color: "rgba(255,255,255,0.9)", letterSpacing: 1.5, textTransform: "uppercase", fontWeight: 300, display: "flex", alignItems: "center", gap: 7 }}>
                 <span style={{ opacity: 0.7 }}>{icon}</span>{text}
               </span>
@@ -417,7 +417,7 @@ export default function RocheClinic() {
           </div>
           <div style={{ marginTop: "2rem", display: "flex", flexDirection: "column", gap: 10 }}>
             <a href="tel:647528201" style={{ ...lat, fontSize: 14, color: TEXTGREY, textDecoration: "none", display: "flex", gap: 10, alignItems: "center" }}><span>📞</span>647 528 201 / 960 914 274</a>
-            <a href="mailto:clinicaroche@gmail.com" style={{ ...lat, fontSize: 14, color: TEXTGREY, textDecoration: "none", display: "flex", gap: 10, alignItems: "center" }}><span>✉️</span>clinicaroche@gmail.com</a>
+            <a href="mailto:info@rocheclinic.es" style={{ ...lat, fontSize: 14, color: TEXTGREY, textDecoration: "none", display: "flex", gap: 10, alignItems: "center" }}><span>✉️</span>info@rocheclinic.es</a>
           </div>
         </div>
       )}
@@ -774,7 +774,7 @@ nuestra ciencia.
                       <img src={img057} alt="Dra. Elena Roche Gamón" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 15%" }} />
                     </div>
                     <div>
-                      <div style={{ ...cor, fontSize: 20, color: NEAR_BLACK, fontWeight: 400 }}>Dra. Elena Roche Gamón <span style={{ ...lat, fontSize: 10, color: TEXTGREY, fontWeight: 300, letterSpacing: 0 }}>· Col. nº 46196760</span></div>
+                      <div style={{ ...cor, fontSize: 20, color: NEAR_BLACK, fontWeight: 400 }}>Dra. Elena Roche Gamón <span style={{ ...lat, fontSize: 10, color: TEXTGREY, fontWeight: 300, letterSpacing: 0 }}>· Col. nº 464619676</span></div>
                       <div style={{ ...lat, fontSize: 10, color: BLUE, letterSpacing: 2, textTransform: "uppercase", fontWeight: 400, marginTop: 4 }}>Directora · Especialista en Tricología y Trasplante Capilar</div>
                     </div>
                   </div>
@@ -859,7 +859,7 @@ nuestra ciencia.
           <div className="contact-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1.6fr", gap: isMobile ? "2.5rem" : "4rem", alignItems: "start" }}>
             <AnimatedSection>
               <h3 style={{ ...cor, fontSize: 22, fontWeight: 400, color: NEAR_BLACK, marginBottom: "2rem" }}>Información de contacto</h3>
-              {[["📍", "Dirección", "ADDR:Calle Emili Ferrer 2a bajo, Catarroja (Valencia)"], ["✉️", "Email", "clinicaroche@gmail.com"], ["🕐", "Horario", "Lun y Mié: 9:30–13:30 y 15:30–20:00\nMar y Jue: 9:00–14:30"], ["📷", "Instagram", "INSTA:@rocheclinic"]].map(([icon, label, val]) => (
+              {[["📍", "Dirección", "ADDR:Calle Emili Ferrer 2a bajo, Catarroja (Valencia)"], ["✉️", "Email", "info@rocheclinic.es"], ["🕐", "Horario", "Lun y Mié: 9:30–13:30 y 15:30–20:00\nMar y Jue: 9:00–14:30"], ["📷", "Instagram", "INSTA:@rocheclinic"]].map(([icon, label, val]) => (
                 <div key={label} style={{ display: "flex", gap: 14, marginBottom: "1.75rem", alignItems: "flex-start" }}>
                   <span style={{ fontSize: 15, marginTop: 2, opacity: 0.4 }}>{icon}</span>
                   <div>
